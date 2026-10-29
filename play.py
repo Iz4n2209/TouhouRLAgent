@@ -2,7 +2,7 @@ import os
 from stable_baselines3 import PPO
 from environment import TouhouEnv
 
-VERSION = "v1_base"
+VERSION = "v1_base"  # change for every evaluation run
 RUN_DIRECTORY = os.path.join("history", VERSION)
 
 environment = TouhouEnv()
