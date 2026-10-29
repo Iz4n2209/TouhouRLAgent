@@ -6,7 +6,7 @@ import numpy as np
 from stable_baselines3 import PPO
 from environment import TouhouEnv
 
-VERSION = "v2_20_Bullets_s1"  # change for every evaluation run
+VERSION = "v2_20_Bullets_s2"  # change for every evaluation run
 NOTE = "Observe 20 Bullets"                        # what changed in this version
 N_EPISODES = 300
 
