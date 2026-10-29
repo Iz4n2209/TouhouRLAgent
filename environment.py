@@ -3,7 +3,7 @@ import gymnasium as gym
 from gymnasium import spaces
 from game import Game, WIDTH, HEIGHT
 
-N_OBSERVED_BULLETS = 10  # Number of closest bullets observed by the agent
+N_OBSERVED_BULLETS = 20  # Number of closest bullets observed by the agent
 MAX_STEPS = 3600  # 60 seconds at 60 FPS
 
 

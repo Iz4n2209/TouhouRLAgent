@@ -6,8 +6,8 @@ import numpy as np
 from stable_baselines3 import PPO
 from environment import TouhouEnv
 
-VERSION = "v1_base"  # change for every evaluation run
-NOTE = "base"                        # what changed in this version
+VERSION = "v2_20_Bullets_s1"  # change for every evaluation run
+NOTE = "Observe 20 Bullets"                        # what changed in this version
 N_EPISODES = 300
 
 RUN_DIRECTORY = os.path.join("history", VERSION)
@@ -25,7 +25,7 @@ for _ in range(N_EPISODES):
     while not (terminated or truncated):
         action, _ = model.predict(observation, deterministic=True)
         observation, reward, terminated, truncated, _ = environment.step(int(action))
-    episode_lengths.append(environment.pasos)
+    episode_lengths.append(environment.steps)
 
 episode_lengths = np.array(episode_lengths)
 

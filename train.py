@@ -3,7 +3,7 @@ from stable_baselines3 import PPO
 from stable_baselines3.common.callbacks import CheckpointCallback
 from environment import TouhouEnv
 
-VERSION = "v1_base"                  # change for every training run
+VERSION = "v2_20_Bullets"                  # change for every training run
 RUN_DIRECTORY = os.path.join("history", VERSION)
 
 if os.path.exists(RUN_DIRECTORY):
